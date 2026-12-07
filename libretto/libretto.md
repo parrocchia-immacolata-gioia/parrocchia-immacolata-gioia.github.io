@@ -172,6 +172,7 @@ permalink: /libretto/libretto/
 [ 292. SERVIRE È REGNARE](/libretto/292/)   
 [ 293. IN QUESTA OSCURITÀ](/libretto/293/)   
 [ 294. PIETRE VIVE](/libretto/294/)   
+[ 295. AVE DOLCE MARIA](/libretto/295/)   
 [ L1. ACCLAMATE AL SIGNORE](/libretto/L001/)   
 [ L2. ACCOGLI I NOSTRI DONI](/libretto/L002/)   
 [ L3. ACCOGLIMI](/libretto/L003/)   
