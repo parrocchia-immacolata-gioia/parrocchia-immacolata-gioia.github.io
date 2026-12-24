@@ -192,7 +192,7 @@ R. Oggi su tutta la terra i cieli stillano dolcezza.
 
 ## ANNUNCIO DELLA NASCITA DEL SIGNORE (KALENDA)
 *Ottavo giorno prima delle calende di gennaio,*  
-*luna quinta.*  
+*luna sedicesima.*  
 
 Trascorsi molti secoli   
 dalla creazione del mondo,  
@@ -250,7 +250,7 @@ secondo la carne.
 {% include canti/219.md %}   
 
 ## Comunione   
-{% include canti/044.md %}   
+{% include canti/200.md %}   
 {% include canti/278.md %}   
 
 # FISSA GLI OCCHI
